@@ -18,7 +18,7 @@
 #    https://u2tt.github.io/sql-quest/
 
 # 3. 源码版（想改题库时用）
-npm run serve        # → http://127.0.0.1:8123
+pnpm run serve        # → http://127.0.0.1:8123
 ```
 
 单文件版 1.2MB，把 SQLite 引擎的 wasm 转成 base64 塞进了 js。代价是体积涨三分之一，换来的是 `file://` 下也能跑——不用起 HTTP 服务，拷到 U 盘或者发给别人都行。
@@ -117,20 +117,20 @@ departments(5) ──< teachers(18) ──< courses(24) ──┐
 ## 开发
 
 ```bash
-npm run serve     # 本地预览 :8123
-npm run verify    # 题库自检：参考答案端到端 + 起始代码不该通关 + 负例拦截
-npm run e2e       # 浏览器端到端 46 项
-npm run editor    # 格式化 / 补全 / 高亮 56 项
-npm run settings  # 设置面板 16 项
-npm run fullplay  # 浏览器里把 50 关逐个打通
-npm run adv       # 进阶 11 关逐个通关
-npm run offline   # 单文件版 file:// + 断网验证
-npm run live      # 部署后实测线上站点能不能真答题
-npm run content   # 右侧表格 DOM 文本 vs SQL 结果逐格比对
-npm run ui-audit  # 对比度 / 溢出 / 字号阶梯
-npm run vendor    # 重新裁剪打包 sql-formatter
-npm run build     # 裁剪依赖 + 打包 dist/sql-quest.html
-npm run data      # 重新生成两套示例数据库（需 uv）
+pnpm run serve     # 本地预览 :8123
+pnpm run verify    # 题库自检：参考答案端到端 + 起始代码不该通关 + 负例拦截
+pnpm run e2e       # 浏览器端到端 46 项
+pnpm run editor    # 格式化 / 补全 / 高亮 56 项
+pnpm run settings  # 设置面板 16 项
+pnpm run fullplay  # 浏览器里把 50 关逐个打通
+pnpm run adv       # 进阶 11 关逐个通关
+pnpm run offline   # 单文件版 file:// + 断网验证
+pnpm run live      # 部署后实测线上站点能不能真答题
+pnpm run content   # 右侧表格 DOM 文本 vs SQL 结果逐格比对
+pnpm run ui-audit  # 对比度 / 溢出 / 字号阶梯
+pnpm run vendor    # 重新裁剪打包 sql-formatter
+pnpm run build     # 裁剪依赖 + 打包 dist/sql-quest.html
+pnpm run data      # 重新生成两套示例数据库（需 uv）
 ```
 
 除了 `serve` 和 `build`，其余都要先起服务。改完题库务必跑 `verify`，它会检查每关参考答案能否通过自己的校验。
@@ -153,7 +153,7 @@ npm run data      # 重新生成两套示例数据库（需 uv）
 }
 ```
 
-加完跑 `npm run verify`，它会用你的 `solution` 反推期望结果并验证自洽。
+加完跑 `pnpm run verify`，它会用你的 `solution` 反推期望结果并验证自洽。
 
 ## 项目结构
 

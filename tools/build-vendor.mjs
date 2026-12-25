@@ -19,7 +19,7 @@ const SQLITE_DIALECT = path.join(
 );
 
 if (!fs.existsSync(SQLITE_DIALECT)) {
-  console.error('找不到 sql-formatter 的 sqlite 方言文件，请先 npm install');
+  console.error('找不到 sql-formatter 的 sqlite 方言文件，请先 pnpm install');
   process.exit(1);
 }
 

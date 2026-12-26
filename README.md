@@ -3,10 +3,13 @@
   <p>在浏览器里写 SQL、运行 SQLite，用真实查询结果逐关练习。</p>
   <p><a href="https://u2tt.github.io/sql-quest/"><strong>在线体验</strong></a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/u2tt/sql-quest/main/dist/sql-quest.html"><strong>下载离线单文件版</strong></a></p>
   <p>
-    <a href="https://github.com/u2tt/sql-quest/stargazers"><img src="https://img.shields.io/github/stars/u2tt/sql-quest" alt="GitHub Stars"></a>
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/u2tt/sql-quest" alt="MIT License"></a>
+    <a href="https://github.com/u2tt/sql-quest/stargazers"><img src="https://img.shields.io/github/stars/u2tt/sql-quest?style=flat-square" alt="GitHub Stars"></a>
+    <a href="https://github.com/u2tt/sql-quest/blob/main/LICENSE"><img src="https://img.shields.io/github/license/u2tt/sql-quest?style=flat-square" alt="MIT License"></a>
+    <a href="https://github.com/u2tt/sql-quest"><img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square" alt="JavaScript"></a>
+    <a href="https://u2tt.github.io/sql-quest/"><img src="https://img.shields.io/badge/demo-GitHub%20Pages-222222?style=flat-square" alt="GitHub Pages 在线体验"></a>
+    <img src="https://img.shields.io/badge/engine-SQLite%20(sql.js)-003B57?style=flat-square" alt="SQLite via sql.js">
+    <a href="https://github.com/u2tt/sql-quest/blob/main/package.json"><img src="https://img.shields.io/badge/package%20manager-pnpm%2011.25.0-F69220?style=flat-square" alt="pnpm 11.25.0"></a>
   </p>
-  <p><sub>Stars 徽章显示仓库星标数；许可证徽章对应仓库中的 MIT License。</sub></p>
 </div>
 
 
